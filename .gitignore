@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Environment variables
+.env
+
+# Private study materials
+notes/Notes/
+private notes and books/
+*.pdf
+*.epub
+*.docx
